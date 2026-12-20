@@ -10,7 +10,7 @@ curl -fsSL https://raw.githubusercontent.com/codexzzzz/SideDock/main/install.sh 
 
 1. В «Файлах» распакуй SideDock.zip.
 2. В a-Shell / a-Shell mini выполни pickFolder и выбери распакованную папку.
-3. Запусти: python3 -I sidedock.py
+3. Запусти: python3 sidedock.py
 Откроется HTML-интерфейс. Без iPhone можно открыть index.html: выбор и локальное чтение IPA работают; запуск установки недоступен.
 Для первого запуска без SideInstaller/SideStore установи официальный siboot из https://github.com/FrizzleM/siboot#how-to-use-it. На iOS 27+ доступно сопряжение на устройстве; поддерживаемые более старые версии требуют файл сопряжения с компьютера. Wi-Fi и Loopback нужны движку, не просмотру HTML.
 Два реальных маршрута:

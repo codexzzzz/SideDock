@@ -90,7 +90,7 @@ def main():
     device=os.environ.get('TERM_PROGRAM')=='a-Shell'
     docs=Path.home()/'Documents'
     if not device:
-        print("На iPhone: a-Shell → pickFolder → python3 -I sidedock.py. Для просмотра на компьютере открой index.html.")
+        print("На iPhone: a-Shell → pickFolder → python3 sidedock.py. Для просмотра на компьютере открой index.html.")
         return 1
     s=Server(docs,device); url=s.origin+s.prefix
     worker=threading.Thread(target=s.serve_forever,daemon=True);worker.start()

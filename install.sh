@@ -12,7 +12,7 @@ if [ "${TERM_PROGRAM:-}" = "a-Shell" ]; then
       'import hashlib' \
       'from pathlib import Path' \
       'root=Path(__file__).parent' \
-      'expected={"index.html":"3a2a61f6aff523dc5309efc4a10495d13ee85552971cc5fbf660d86c3e43fab6","sidedock.py":"f9c149dfe1285b2e29cd35ab938f3443002b603886f82f49c786bd36879bb9b0"}' \
+      'expected={"index.html":"3a2a61f6aff523dc5309efc4a10495d13ee85552971cc5fbf660d86c3e43fab6","sidedock.py":"6e6cd08ed76beb6295d76861aa35efd6495212262f01c1965840dd7285f96d22"}' \
       'try:' \
       '    ok=all(hashlib.sha256((root/name).read_bytes()).hexdigest()==digest for name,digest in expected.items())' \
       'except OSError:' \
@@ -24,7 +24,7 @@ if [ "${TERM_PROGRAM:-}" = "a-Shell" ]; then
     python3 "$dir/.verify.py"
     if [ -f "$dir/.verified" ]; then
       rm -f "$dir/.verified" "$dir/.verify.py"
-      python3 -I "$dir/sidedock.py"
+      python3 "$dir/sidedock.py"
     else
       printf '%s\n' 'SideDock: files could not be verified.'
     fi
